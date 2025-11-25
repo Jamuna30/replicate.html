@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        html{
+            scroll-behavior: smooth;
+        }
+        nav{
+            background-color: #abc;
+            padding: 1px;
+            position: fixed;
+            width: 100%;
+        }
+        ul{
+            list-style: none;
+            display: flex;
+            gap: 50px;
+            justify-content: center
+        }
+        a{
+            text-decoration: none;
+            color: black;
+        }
+        a:hover{
+            color: aqua;
+            background-color: #fff;
+        }
+        li{
+            transition: transform 2s;
+        }
+        li:hover{
+            transform: scale(1.5);
+        }
+        #a{
+            text-align: center;
+            height: 100vh;
+            padding-top: 150px;
+            background-image: url("c1.avif");
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-attachment: fixed;
+            background-blend-mode: color;
+            background-color: rgba(255, 255, 255,0.6);
+        }
+        #b{
+            text-align: center;
+            height: 100vh;
+            padding-top: 150px;
+            background-image: url("c2.jpg");
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-attachment: fixed;
+        }
+        #c{
+            text-align: center;
+            height: 100vh;
+            padding-top: 150px;
+            background-image: url("c3.jpg");
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-attachment: fixed;
+        }
+        #d{
+            text-align: center;
+            height: 100vh;
+            padding-top: 150px;
+            background-image: url("i1.jpg   ");
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-attachment: fixed;
+        }
+        h1{
+            color: #ff1010;
+        }
+    </style>
+
+</head>
+<body>
+        <nav>
+        <ul>
+            <li><a href="#a">Home</a></li>
+            <li><a href="#b">About</a></li>
+            <li><a href="#c">Product</a></li>
+            <li><a href="#d">Contact</a></li>
+        </ul>
+    </nav>
+    <div id="a">
+        <h1>WELCOME TO  MY PAGE</h1>
+    </div>
+    <div id="b"></div>
+    <div id="c"></div>
+    <div id="d">
+        <form action="./singlepage.html">
+            <fieldset>
+                <legend>CONTACT FORM</legend>
+                <p>
+                    <label for="">Name:</label>
+                    <input type="text" required placeholder="Enter Your Name" re>
+                </p>
+                <p>
+                    <label for="">Mobile:</label>
+                    <input type="tel" required placeholder="Enter Your phno" maxlength="10">
+                </p>
+                <p>
+                    <label for="">Email:</label>
+                    <input type="email" required placeholder="Enter Your email">
+                </p>
+                <p>
+                    <input type="submit" value="Submit3">
+                </p>
+            </fieldset>
+        </form>
+    </div>
+</body>
+</html>
+
+
+</body>
+</html>
